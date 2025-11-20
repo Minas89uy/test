@@ -1,0 +1,17 @@
+^SAMPLE = GSM0000001
+!Sample_title = LMNA organoid sample 1
+!Sample_source_name_ch1 = Cardiac organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_library_strategy = RNA-Seq
+!Sample_characteristics_ch1 = cell type: cardiomyocyte
+!Sample_characteristics_ch1 = condition: control
+!Sample_characteristics_ch1 = donor: DonorA
+
+^SAMPLE = GSM0000002
+!Sample_title = LMNA organoid sample 2
+!Sample_source_name_ch1 = Cardiac organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_library_strategy = RNA-Seq
+!Sample_characteristics_ch1 = cell type: cardiomyocyte
+!Sample_characteristics_ch1 = condition: LMNA mutation
+!Sample_characteristics_ch1 = donor: DonorB
